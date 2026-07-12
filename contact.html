@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Masterbatch — Bhimrajka Ltd. | Bhimrajka Group</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .contact-hero {
+            position: relative;
+            padding: 160px 0 80px 0;
+            background-image: linear-gradient(to right, rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.4)), url('assets/images/hero_lab.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--color-white);
+            text-align: center;
+        }
+
+        .contact-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            font-family: var(--font-heading);
+            color: var(--color-white);
+        }
+
+        .contact-hero p {
+            font-size: 1.25rem;
+            line-height: 1.6;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 50px;
+            margin-top: 10px;
+        }
+
+        .office-card {
+            background-color: var(--color-bg);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            margin-bottom: 20px;
+            transition: all var(--transition-normal);
+        }
+
+        .office-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--color-primary);
+        }
+
+        .office-card h4 {
+            font-size: 1.2rem;
+            color: var(--color-secondary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .office-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 8px;
+            font-size: 0.92rem;
+            color: var(--color-text);
+        }
+
+        .office-info-item svg {
+            margin-top: 3px;
+            color: var(--color-primary);
+        }
+
+        .premium-form-card {
+            background-color: var(--color-white);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .premium-form-card h3 {
+            font-size: 1.6rem;
+            color: var(--color-secondary);
+            margin-bottom: 8px;
+        }
+
+        .premium-form-card p {
+            font-size: 0.92rem;
+            color: var(--color-muted);
+            margin-bottom: 24px;
+        }
+
+        .map-section {
+            margin-top: 60px;
+        }
+
+        .map-section h3 {
+            font-size: 1.6rem;
+            color: var(--color-secondary);
+            margin-bottom: 20px;
+        }
+
+        .map-container {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid var(--color-border);
+            box-shadow: var(--shadow-sm);
+            height: 400px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .premium-form-card {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="assets/images/logo.png" alt="Bhimrajka Logo" class="logo-img">
+                </a>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-item">Home</a></li>
+                    
+                    <li><a href="about.html" class="nav-item">About Us</a></li>
+
+                    <li class="nav-dropdown-wrapper">
+                        <a href="solutions.html" class="nav-item active-nav dropdown-trigger">Solutions <span class="chevron"></span></a>
+                        <ul class="dropdown-menu">
+                            <li class="nav-subdropdown-wrapper">
+                                <a href="additive-masterbatch.html" class="subdropdown-trigger">Additive Masterbatches <span class="chevron-right"></span></a>
+                                <ul class="subdropdown-menu">
+                                    <li><a href="additive-masterbatch.html#absorb">OptiBatch® Absorb</a></li>
+                                    <li><a href="additive-masterbatch.html#anox">OptiBatch® Anox</a></li>
+                                    <li><a href="additive-masterbatch.html#antiblock">OptiBatch® Antiblock</a></li>
+                                    <li><a href="additive-masterbatch.html#antistat">OptiBatch® Antistat</a></li>
+                                    <li><a href="additive-masterbatch.html#flow">OptiBatch® Flow</a></li>
+                                    <li><a href="additive-masterbatch.html#glide">OptiBatch® Glide</a></li>
+                                    <li><a href="additive-masterbatch.html#gloss">OptiBatch® Gloss</a></li>
+                                    <li><a href="additive-masterbatch.html#halo">OptiBatch® Halo</a></li>
+                                    <li><a href="additive-masterbatch.html#protect">OptiBatch® Protect</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="black-masterbatch.html" class="active-nav">Black Masterbatch</a></li>
+                            <li><a href="color-masterbatch.html">Color Masterbatch</a></li>
+                            <li><a href="filler-masterbatch.html">Filler Masterbatches</a></li>
+                            <li><a href="specialty-compounds.html">Specialty Compounds</a></li>
+                            <li><a href="white-masterbatch.html">White Masterbatch</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-dropdown-wrapper">
+                        <a href="applications.html" class="nav-item dropdown-trigger">Industries <span class="chevron"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="agricultural.html">Agricultural</a></li>
+                            <li><a href="appliances.html">Appliances</a></li>
+                            <li><a href="automotive.html">Automotive</a></li>
+                            <li><a href="household.html">Household</a></li>
+                            <li><a href="hygiene.html">Hygiene</a></li>
+                            <li><a href="material-handling.html">Material Handling</a></li>
+                            <li><a href="packaging.html">Packaging</a></li>
+                            <li><a href="petrochemicals.html">Petrochemicals</a></li>
+                        </ul>
+                    </li>
+
+                    
+                    <li><a href="contact.html" class="nav-item btn-contact-nav active-nav">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    
+
+    
+    <!-- Split Section -->
+    <section class="section-padding" style="background-color: var(--color-white); padding-top: 140px !important;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;">
+                <h1 style="font-family: var(--font-heading); color: var(--color-secondary); font-size: 2.6rem; font-weight: 800; margin-bottom: 12px;">Contact Us</h1>
+                <p style="color: var(--color-text); font-size: 1.08rem; max-width: 800px; margin: 0 auto; line-height: 1.6;">Have a technical inquiry, request for sample materials, or need raw material counseling? Connect with our technical sales team.</p>
+            </div>
+            <div class="contact-grid">
+                
+                <!-- Left Column: Offices -->
+                <div>
+                    <h3 style="font-size: 1.75rem; color: var(--color-secondary); margin-bottom: 20px;">Our Offices</h3>
+                    
+                    <!-- Head Office -->
+                    <div class="office-card" style="border-left: 4px solid var(--color-primary);">
+                        <h4>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Corporate Headquarter
+                        </h4>
+                        <div class="office-info-item">
+                            <span>184-B, Maker Tower 'E', 18th Floor, Cuffe Parade, Mumbai - 400005, India</span>
+                        </div>
+                        <div class="office-info-item">
+                            <strong>Tel:</strong> <span>+91-22-4050 4050</span>
+                        </div>
+                        <div class="office-info-item">
+                            <strong>Email:</strong> <span>info@bhimrajka.com</span>
+                        </div>
+                    </div>
+
+                    <!-- Tech Plant -->
+                    <div class="office-card" style="border-left: 4px solid var(--color-secondary);">
+                        <h4>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                            Factory
+                        </h4>
+                        <div class="office-info-item">
+                            <span>Survey No. 46/2, Gondegaon Road, Shrirampur, District Ahmednagar, Maharashtra - 413709, India</span>
+                        </div>
+                        <div class="office-info-item">
+                            <strong>Focus:</strong> <span>Active compounding, quality inspection lab, and customized masterbatch pilot trials.</span>
+                        </div>
+                    </div>
+
+                    <!-- Regional Offices -->
+                    <div class="office-card">
+                        <h4>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            Regional Sales Network
+                        </h4>
+                        <p style="font-size: 0.88rem; line-height: 1.5; color: var(--color-text); margin-bottom: 12px;">
+                            We maintain sales representatives and distribution warehouses in major industrial zones to ensure rapid logistics:
+                        </p>
+                        <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; font-weight: 600; color: var(--color-secondary);">
+                            <span style="background: rgba(7,28,94,0.04); padding: 4px 10px; border-radius: 12px;">New Delhi</span>
+                            <span style="background: rgba(7,28,94,0.04); padding: 4px 10px; border-radius: 12px;">Surat</span>
+                            
+                            <span style="background: rgba(7,28,94,0.04); padding: 4px 10px; border-radius: 12px;">Chennai</span>
+                            <span style="background: rgba(7,28,94,0.04); padding: 4px 10px; border-radius: 12px;">Kolkata</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Form -->
+                <div>
+                    <div class="premium-form-card">
+                        <h3>Send Us a Message</h3>
+                        <p>Our sales support and laboratory compounding engineers are ready to answer your technical questions.</p>
+                        
+                        <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Inquiry successfully sent! A technical advisor will contact you within 24 hours.');">
+                            <div class="form-group">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" required placeholder="Alexander Vance">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" required placeholder="alex@company.com">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" required placeholder="+91 98765 43210">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Product / Compound Interest</label>
+                                <select class="form-control">
+                                    <option>Additive Masterbatches (Slips, Blocks, Stabilizers)</option>
+                                    <option>Cabot® Black Masterbatches (PLASBLAK®)</option>
+                                    <option>Color Masterbatches (RAL / Pantone matching)</option>
+                                    <option>Filler Masterbatches (CaCO3 / Talc)</option>
+                                    <option>OptiBatch™ Breath (Hygiene Backsheets)</option>
+                                    <option>OptiBatch™ Absorb (Moisture Absorbent / Pharma Foil)</option>
+                                    <option>General Compounding Consultation</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Message / Technical Requirement</label>
+                                <textarea class="form-control" rows="4" required placeholder="Describe your base polymer resin, processing conditions, and performance targets..."></textarea>
+                            </div>
+                            <button type="submit" class="form-btn">Submit Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <h3>Corporate Headquarters: Maker Tower E, Cuffe Parade</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.2007871638847!2d72.8184511!3d18.9113645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7d1e8ef0640bb%3A0xe54d3ebdf5026bc!2sMaker%20Tower%20E%2C%20Cuffe%20Parade%2C%20Mumbai%2C%20Maharashtra%20400005!5e0!3m2!1sen!2sin!4v1783400000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid-layout">
+            <div class="footer-brand-pane">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="Bhimrajka Logo" class="footer-logo-img">
+                </div>
+                <p>Advanced masterbatches, custom functional compounding, and premium specialty solutions driving progress across global markets.</p>
+                <p class="footer-copyright">&copy; 2026 Bhimrajka Ltd. All rights reserved.<br>CIN: U25111MH1993PLC072458</p>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Solutions</h4>
+                <ul>
+                    <li><a href="additive-masterbatch.html">Additive Masterbatches</a></li>
+                    <li><a href="black-masterbatch.html" class="active-nav">Black Masterbatch</a></li>
+                    <li><a href="color-masterbatch.html">Color Masterbatch</a></li>
+                    <li><a href="filler-masterbatch.html">Filler Masterbatches</a></li>
+                    <li><a href="specialty-compounds.html">Specialty Compounds</a></li>
+                    <li><a href="white-masterbatch.html">White Masterbatch</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="applications.html">Applications</a></li>
+                    <li><a href="index.html">Technical Center</a></li>
+                    <li><a href="index.html">Sustainability</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Headquarters</h4>
+                <p>184-B, Maker Tower 'E', 18th Floor, Cuffe Parade, Mumbai - 400005, India</p>
+                <p style="margin-top: 10px;"><strong>Email:</strong> info@polmannindia.com</p>
+                <p><strong>Tel:</strong> +91-22-4050 4050</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

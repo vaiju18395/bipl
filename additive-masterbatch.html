@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>White Masterbatch — Bhimrajka Ltd. | Bhimrajka Group</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .product-hero {
+            background-image: linear-gradient(to right, rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.4)), url('assets/images/additive_mb.png');
+        }
+
+        /* Tabs styling */
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Left-aligned competitor style navigation */
+        .page-split-grid {
+            grid-template-columns: 1fr 2.6fr !important;
+            gap: 60px !important;
+        }
+
+        .competitor-sidebar-nav {
+            margin-bottom: 30px;
+            font-family: var(--font-body);
+        }
+
+        .competitor-sidebar-header {
+            background-color: var(--color-primary); /* Brand Orange */
+            color: var(--color-white);
+            padding: 14px 18px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-family: var(--font-heading);
+            border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+        }
+
+        .competitor-sidebar-subheader {
+            color: var(--color-primary);
+            padding: 10px 0 8px 0;
+            font-weight: 700;
+            font-size: 0.88rem;
+            border-bottom: 2px solid var(--color-primary);
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .competitor-sidebar-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .competitor-sidebar-list li {
+            margin-bottom: 10px;
+        }
+
+        .competitor-sidebar-list li a {
+            display: block;
+            color: var(--color-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            line-height: 1.45;
+            font-weight: 600;
+            transition: all var(--transition-fast);
+            padding: 6px 0 6px 14px;
+            border-left: 3px solid transparent;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .competitor-sidebar-list li a:hover {
+            color: var(--color-primary);
+            border-left-color: rgba(242, 130, 18, 0.4);
+            padding-left: 18px;
+        }
+
+        .competitor-sidebar-list li a.active {
+            color: var(--color-primary) !important;
+            font-weight: 800;
+            border-left-color: var(--color-primary);
+            padding-left: 18px;
+        }
+
+        @media (max-width: 768px) {
+            .page-split-grid {
+                grid-template-columns: 1fr !important;
+                gap: 40px !important;
+            }
+            .competitor-sidebar-list li a {
+                padding-left: 10px;
+            }
+            .competitor-sidebar-list li a.active {
+                padding-left: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="assets/images/logo.png" alt="Bhimrajka Logo" class="logo-img">
+                </a>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-item">Home</a></li>
+                    
+                    <li><a href="about.html" class="nav-item">About Us</a></li>
+
+                    <li class="nav-dropdown-wrapper">
+                        <a href="solutions.html" class="nav-item active-nav dropdown-trigger">Solutions <span class="chevron"></span></a>
+                        <ul class="dropdown-menu">
+                            <li class="nav-subdropdown-wrapper">
+                                <a class="active-nav" href="additive-masterbatch.html" class="subdropdown-trigger">Additive Masterbatches <span class="chevron-right"></span></a>
+                                <ul class="subdropdown-menu">
+                                    <li><a href="additive-masterbatch.html#absorb">OptiBatch® Absorb</a></li>
+                                    <li><a href="additive-masterbatch.html#anox">OptiBatch® Anox</a></li>
+                                    <li><a href="additive-masterbatch.html#antiblock">OptiBatch® Antiblock</a></li>
+                                    <li><a href="additive-masterbatch.html#antistat">OptiBatch® Antistat</a></li>
+                                    <li><a href="additive-masterbatch.html#flow">OptiBatch® Flow</a></li>
+                                    <li><a href="additive-masterbatch.html#glide">OptiBatch® Glide</a></li>
+                                    <li><a href="additive-masterbatch.html#gloss">OptiBatch® Gloss</a></li>
+                                    <li><a href="additive-masterbatch.html#halo">OptiBatch® Halo</a></li>
+                                    <li><a href="additive-masterbatch.html#protect">OptiBatch® Protect</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="black-masterbatch.html">Black Masterbatch</a></li>
+                            <li><a href="color-masterbatch.html">Color Masterbatch</a></li>
+                            <li><a href="filler-masterbatch.html">Filler Masterbatches</a></li>
+                            <li><a href="specialty-compounds.html">Specialty Compounds</a></li>
+                            <li><a href="white-masterbatch.html" class="active-nav">White Masterbatch</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-dropdown-wrapper">
+                        <a href="applications.html" class="nav-item dropdown-trigger">Industries <span class="chevron"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="agricultural.html">Agricultural</a></li>
+                            <li><a href="appliances.html">Appliances</a></li>
+                            <li><a href="automotive.html">Automotive</a></li>
+                            <li><a href="household.html">Household</a></li>
+                            <li><a href="hygiene.html">Hygiene</a></li>
+                            <li><a href="material-handling.html">Material Handling</a></li>
+                            <li><a href="packaging.html">Packaging</a></li>
+                            <li><a href="petrochemicals.html">Petrochemicals</a></li>
+                        </ul>
+                    </li>
+
+                    
+                    <li><a href="contact.html" class="nav-item btn-contact-nav">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    
+
+    <!-- Product Hero -->
+    <section class="product-hero">
+        <div class="container product-hero-container">
+            <h1>Additive Masterbatches</h1>
+            <p>High-opacity, superior brightness, and dispersion properties designed to deliver excellent UV protection and whiteness for multiple resin types.</p>
+        </div>
+    </section>
+
+    <!-- Content Split Section -->
+    <section class="section-padding" style="background-color: var(--color-white); padding-top: 50px;">
+        <div class="container page-split-grid">
+            
+            <!-- Sidebar Pane (Left side) -->
+            <div class="sidebar-pane">
+                <div class="competitor-sidebar-nav">
+                    <div class="competitor-sidebar-header">Products &amp; Applications</div>
+                    <div class="competitor-sidebar-subheader">Products+</div>
+                    <ul class="competitor-sidebar-list">
+                        <li><a href="#" class="tab-trigger active" data-tab="tab-overview">Overview</a></li>
+                        <li><a href="#" class="tab-trigger" data-tab="tab-ppa">Polymer Processing Aid (PPA)</a></li>
+                        <li><a href="#" class="tab-trigger" data-tab="tab-antioxidant">Antioxidants</a></li>
+                        <li><a href="#" class="tab-trigger" data-tab="tab-antistatic">Antistatic Agents</a></li>
+                        <li><a href="#" class="tab-trigger" data-tab="tab-slip">Slip Agents</a></li>
+                        <li><a href="#" class="tab-trigger" data-tab="tab-slip-antiblock">Slip &amp; Antiblock</a></li>
+                        <li><a href="#" class="tab-trigger" data-tab="tab-desiccant">Desiccants</a></li>
+                        <li><a href="#" class="tab-trigger" data-tab="tab-uv">UV Stabilizers</a></li>
+                        <li><a href="#" class="tab-trigger" data-tab="tab-antiblock">Antiblock Agents</a></li>
+                    </ul>
+                </div>
+
+                <div class="inquiry-card">
+                    <h3>Request Additives Info</h3>
+                    <p>Discuss your processing conditions, cycle times, and stabilization goals with our lab engineers.</p>
+                    <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Request sent! Our team will contact you shortly.');">
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" required placeholder="Sarah Jenkins">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" required placeholder="sarah@company.com">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Active Additive Interest</label>
+                            <select class="form-control">
+                                <option>OptiBatch™ Flow (PPA)</option>
+                                <option>OptiBatch™ Anox (Antioxidant)</option>
+                                <option>OptiBatch™ Antistat</option>
+                                <option>OptiBatch™ Glide / Antiblock</option>
+                                <option>OptiBatch™ Halo (UV Stabilizer)</option>
+                                <option>Other / Multiple Systems</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="form-btn">Request Quote</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Main Content Pane (Right side) -->
+            <div class="main-content-pane">
+                <div class="brand-logo-container" style="margin-bottom: 20px;">
+                    <img src="assets/images/optibatch.png" alt="OptiBatch Logo" style="height: 50px; width: auto; display: block;">
+                </div>
+                
+                <div class="tab-contents-container">
+
+                    <!-- Tab Content: Additive Masterbatch -->
+                    <div id="tab-overview" class="tab-content active">
+                        <h2>Engineered Performance for Every Application</h2>
+                        <p>Our Additive Masterbatch range is designed to enhance the functional performance of plastic products without compromising their base properties. Formulated with high-quality active ingredients and compatible carrier resins, these masterbatches give your products the exact performance characteristics they need — from UV protection to flame retardancy — while maintaining smooth processing and consistent quality across every batch.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Why Choose Our Additive Masterbatch?</h3>
+                        <p style="margin-top: 10px;">Our additive masterbatches disperse evenly through the base polymer, so performance benefits are delivered consistently across the entire product with no weak points or uneven zones. They protect finished goods from UV degradation, help resist fire with flame-retardant grades, and can add antistatic, slip, or antiblock properties to make handling, packaging, and processing easier. Antimicrobial and antioxidant variants help products stay hygienic and resist ageing over their working life.</p>
+                        <p style="margin-top: 10px;">They're built to process smoothly on standard equipment, improving melt flow and reducing processing disruptions like screw torque build-up or die contamination, so production runs stay efficient with minimal downtime. Because the active ingredients are carried in a compatible resin base, they blend seamlessly into the polymer without affecting mechanical strength, clarity, or surface finish.</p>
+                        <p style="margin-top: 10px;">Every batch is manufactured for reliable, repeatable performance, so you get the same functional results run after run. Formulations are available to meet food-contact, medical, REACH, RoHS, and other international regulatory requirements, making them suitable for demanding, compliance-sensitive industries. The result is a cost-effective way to build real functional value into your products while strengthening customer trust and brand reputation.</p>
+
+                        <h3 style="margin-top: 25px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Target Applications</h3>
+                        <p style="margin-top: 10px;">Ideal for use across packaging, films, agriculture products, automotive components, consumer goods, medical devices, and industrial products requiring enhanced functional performance.</p>
+                    </div>
+
+                    <!-- Tab Content: PPA Masterbatch (Polymer Processing Aid) -->
+                    <div id="tab-ppa" class="tab-content">
+                        <h2>Smoother Processing, Higher Output, Better Surface Quality</h2>
+                        <p>Our PPA (Polymer Processing Aid) Masterbatch is engineered to eliminate melt fracture and surface defects while boosting output during extrusion. Built on fluoropolymer-based technology dispersed in a compatible carrier resin, it forms a thin lubricating layer inside the die during processing, allowing polyolefins to run faster, cooler, and cleaner without sacrificing product quality.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Why Choose Our PPA Masterbatch?</h3>
+                        <p style="margin-top: 10px;">Our PPA masterbatch coats the die wall with a fluoropolymer lubricating layer during processing, reducing friction between the polymer melt and the metal surface. This eliminates melt fracture — the "shark skin" surface roughness that occurs at high shear stress — resulting in smoother, glossier films and products with a noticeably better finish.</p>
+                        <p style="margin-top: 10px;">By reducing melt resistance, it allows manufacturers to run at higher line speeds and lower processing temperatures without compromising mechanical properties, cutting energy costs while increasing throughput. It also minimizes die build-up and reduces the frequency of die cleaning, keeping production lines running longer with less downtime and fewer interruptions for maintenance.</p>
+                        <p style="margin-top: 10px;">It disperses well and works across a wide range of polyolefins, including LLDPE, HDPE, and PP, and is compatible with blown film, cast film, pipe, cable, and fibre extrusion processes. Because it reduces gel formation and speeds up colour changeovers, it also helps cut material waste and scrap. The overall result is a more efficient, higher-quality production process with lower operating costs and fewer rejected products.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Technical Specifications</h3>
+                        <ul style="list-style: none; padding-left: 0; margin-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Active Chemistry</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Fluoroelastomer-based process aids (fluoropolymers), dispersed within a compatible polyolefin carrier resin. These migrate out of the carrier phase under shear during extrusion.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Mechanism of Action</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Under the applied shear field, the fluoropolymer phase-separates from the carrier and progressively coats the die surface and die lip, forming a continuous low-surface-energy lubricating layer. This reduces the friction differential between the polymer melt and the metal die wall, lowering back-pressure and eliminating the shear stress that causes melt fracture ("shark skin").</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Dosage</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Typically effective at very low concentrations — often below 1,000 ppm of active fluoropolymer in the final letdown, making it a highly cost-efficient additive relative to the throughput gains achieved.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Carrier Resin Compatibility</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">LLDPE, HDPE, LDPE/LLDPE blends, and PP resins with melt index ≥3 are common carriers; particle size and dispersion quality of the fluoropolymer phase within the masterbatch directly affects coating speed and performance.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Performance Impact</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Field data shows throughput increases of up to 20% in blown film extrusion, along with 30–50% longer intervals between die-cleaning cycles in pipe and film production.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Interactions to Note</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Other additives in the system — particularly pigments and anti-block agents — can affect the rate at which the PPA coats and re-coats the die, so formulation compatibility should be verified when combining with other functional masterbatches.</p>
+                            </li>
+                        </ul>
+
+                        <h3 style="margin-top: 25px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Target Applications</h3>
+                        <p style="margin-top: 10px;">Ideal for blown and cast film extrusion, pipe and profile extrusion, wire and cable coating, fibre and filament production, and any high-throughput polyolefin process prone to melt fracture or die build-up.</p>
+                    </div>
+
+                    <!-- Tab Content: Antioxidant Masterbatch -->
+                    <div id="tab-antioxidant" class="tab-content">
+                        <h2>Protecting Polymers from Heat, Oxidation, and Ageing</h2>
+                        <p>Our Antioxidant Masterbatch is formulated to protect plastics from thermal and oxidative degradation, both during processing and throughout the product's service life. Built on a blend of primary and secondary antioxidants dispersed in a compatible carrier resin, it acts as reliable insurance against the heat and oxygen exposure that causes plastics to weaken, discolour, and break down over time.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Why Choose Our Antioxidant Masterbatch?</h3>
+                        <p style="margin-top: 10px;">Our antioxidant masterbatch protects plastics on two fronts: during high-temperature processing, where heat can trigger chain scission and loss of molecular weight, and throughout the product's working life, where ongoing exposure to oxygen and heat continues to degrade the polymer. By combining primary antioxidants, which neutralize the free radicals that drive oxidation, with secondary antioxidants, which break down harmful peroxides before they cause further damage, it delivers complete, long-term protection.</p>
+                        <p style="margin-top: 10px;">This dual protection keeps plastics from becoming brittle, discoloured, or structurally weak, preserving tensile strength, flexibility, and toughness even in demanding, high-heat applications. It's particularly valuable for recycled and reprocessed materials, which often carry residual degradation from previous processing cycles, helping restore stability and extend usable life.</p>
+                        <p style="margin-top: 10px;">It's compatible with a wide range of polymers including PE, PP, and PVC, and integrates smoothly into standard processing without affecting colour consistency or clarity. The result is a more durable, longer-lasting product with reduced waste, fewer processing defects, and reliable performance across demanding automotive, industrial, and packaging applications.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Technical Specifications</h3>
+                        <ul style="list-style: none; padding-left: 0; margin-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Active Chemistry</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">A synergistic blend of primary and secondary antioxidants. Primary antioxidants are typically hindered phenols or aromatic amines; secondary antioxidants are commonly phosphites or thioesters.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Mechanism of Action</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Thermal and oxidative degradation in polymers proceeds through a radical chain reaction of initiation, propagation, and termination. Primary antioxidants interrupt this cycle by donating hydrogen atoms to neutralize propagating free radicals, halting further chain scission. Secondary antioxidants work by decomposing hydroperoxides into stable, non-reactive compounds before they can generate new radicals — the combination provides protection both during high-temperature processing and across the product's long-term service life.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Dosage</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Typically incorporated at 0.05% to 0.5% active antioxidant content, depending on polymer type, processing temperature, and expected service conditions; masterbatch form allows accurate, low-dust dosing versus handling raw powder antioxidants.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Carrier Resin Compatibility</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">PE, PP, ABS, and other engineering plastics; also widely used in recycled polyolefins and rPET, where residual oxidative damage from prior processing needs to be neutralized.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Performance Considerations</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Well-formulated antioxidant packages are designed to avoid contributing to yellowing over time — a known drawback of poorly balanced or purely phenolic-only systems, particularly in combination with certain TiO2 grades.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Relevant Test Standards</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Long-term thermal stability is commonly assessed through oven-aging protocols (e.g. accelerated aging at 60–100°C) measuring Yellowness Index (ASTM E313) and mechanical property retention over time.</p>
+                            </li>
+                        </ul>
+
+                        <h3 style="margin-top: 25px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Target Applications</h3>
+                        <p style="margin-top: 10px;">Ideal for packaging films, automotive components, industrial parts, recycled and reprocessed polyolefins, agricultural films, and wire & cable applications requiring long-term heat resistance.</p>
+                    </div>
+
+                    <!-- Tab Content: Antistatic Masterbatch -->
+                    <div id="tab-antistatic" class="tab-content">
+                        <h2>Reliable Static Control for Safer, Cleaner Plastic Products</h2>
+                        <p>Our Antistatic Masterbatch is designed to reduce static electricity buildup on plastic surfaces, preventing dust attraction, product sticking, and electrostatic discharge (ESD) that can damage sensitive components or create workplace hazards. Formulated with conductive and dissipative additives dispersed in a compatible carrier resin, it delivers dependable static control across a wide range of plastic applications.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Why Choose Our Antistatic Masterbatch?</h3>
+                        <p style="margin-top: 10px;">Our antistatic masterbatch works by lowering the surface resistivity of the finished plastic, allowing static charges to dissipate safely instead of building up. The additives gradually form a thin conductive layer at the surface, so charges generated by friction during handling, processing, or use are continuously released rather than accumulating to dangerous or disruptive levels.</p>
+                        <p style="margin-top: 10px;">This reduces dust and particle attraction, keeping products cleaner and reducing visible contamination on packaging and components. It also prevents film-to-film sticking and cling during high-speed production, reducing jams and downtime and keeping manufacturing lines running smoothly and efficiently. For electronics and precision components, it provides critical ESD protection, shielding sensitive parts from static discharge that could otherwise cause instant damage or failure.</p>
+                        <p style="margin-top: 10px;">It's compatible with common plastics such as PE, PP, and ABS, and can be tailored to perform reliably even in low-humidity environments where some antistatic technologies lose effectiveness. Formulations are available to meet REACH and RoHS requirements, supporting safe use in packaging, electronics, and industrial applications where both performance and compliance matter.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Technical Specifications</h3>
+                        <ul style="list-style: none; padding-left: 0; margin-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Active Chemistry</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Two main technology types are used — migratory hydrophilic agents (which draw ambient moisture to form a thin conductive film at the surface) and non-migratory conductive fillers such as carbon black or metallic/conductive compounds (which build a permanent conductive network through the polymer matrix).</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Mechanism of Action</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Migratory antistatic agents lower surface resistivity by attracting moisture from the air to create a conductive layer, but their performance can be humidity-dependent. Conductive-filler systems create a physical percolation network within the polymer that dissipates charge independent of humidity, offering more consistent performance in dry environments.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Target Performance</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Surface resistivity is typically brought down to below 10⁹–10¹⁰ ohms/square (from insulative levels of 10¹⁴–10¹⁶ ohms/square in untreated plastics), sufficient to prevent static charge accumulation and enable safe dissipation.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Dosage</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Commonly used at 1% to 5% loading depending on the technology and target resistivity, with conductive-filler systems generally requiring higher loadings for permanent, non-humidity-dependent performance.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Carrier Resin Compatibility</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">PE, PP, ABS, and PC, selected to preserve base polymer clarity, colour, and mechanical properties while achieving the required conductivity.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Relevant Test Standards</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Surface resistivity is measured per ASTM D257 or IEC 61340-2-3, the standard methods for evaluating static-dissipative and conductive plastics used in ESD-sensitive applications.</p>
+                            </li>
+                        </ul>
+
+                        <h3 style="margin-top: 25px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Target Applications</h3>
+                        <p style="margin-top: 10px;">Ideal for electronic component packaging, IC trays, consumer electronics housings, industrial films, protective packaging, and any application where static buildup poses a safety, cleanliness, or product-damage risk.</p>
+                    </div>
+
+                    <!-- Tab Content: Slip Masterbatch -->
+                    <div id="tab-slip" class="tab-content">
+                        <h2>Smoother Handling, Faster Lines, Better Finished Products</h2>
+                        <p>Our Slip Masterbatch is formulated to reduce surface friction on plastic films and products, making them easier to handle, unwind, and convert. By creating a slippery surface layer, it prevents layers from sticking together and helps material glide smoothly through processing and packaging equipment, improving efficiency at every stage of production.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Why Choose Our Slip Masterbatch?</h3>
+                        <p style="margin-top: 10px;">Our slip masterbatch works by allowing slip agents to migrate gradually to the surface of the finished plastic, forming a thin lubricating layer that lowers the coefficient of friction. This makes bags easier to open, sheets easier to separate, and films easier to unwind from rolls, reducing frustration and handling issues for both manufacturers and end users.</p>
+                        <p style="margin-top: 10px;">It significantly reduces film-to-film contact during winding, stacking, and converting, which is especially valuable for take-up rolls and finished film handling. Lower friction also means smoother material flow through extruders and molds, reducing pressure on machinery, extending equipment lifespan, and lowering long-term maintenance costs.</p>
+                        <p style="margin-top: 10px;">Because it minimizes sticking and jamming, it allows high-speed production lines to run faster and more reliably, cutting waste and downtime while improving the overall appearance and professionalism of the finished product. It's compatible with common carriers like PE and PP, and formulations are available that meet food-contact requirements for use in packaging destined for food, agricultural, and pharmaceutical applications.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Technical Specifications</h3>
+                        <ul style="list-style: none; padding-left: 0; margin-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Active Chemistry</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Fatty acid amides, most commonly erucamide or oleamide; synthetic and natural waxes (such as polyethylene wax or carnauba) are used in specialized applications, and non-migratory silicone (PDMS)-based systems are used where permanent, immediate slip is required.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Mechanism of Action</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Slip agents are largely incompatible with the base polymer, so they gradually migrate ("bloom") to the surface after processing, forming a thin lubricating layer that lowers the coefficient of friction (COF) between film layers and between film and processing equipment. Erucamide blooms more slowly than oleamide, making it preferable where a longer, more stable slip effect is needed without interfering with later processes like printing or sealing.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Target Performance</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Typical target COF values for packaging film range from 0.1 to 0.3 (static and kinetic), tested per ASTM D1894, the standard method for measuring coefficient of friction of plastic film and sheeting.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Dosage</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Usage levels vary by polymer and bloom rate but are generally in the range of a few hundred ppm up to 2% active slip agent, with careful dosing required — over-migration can affect print adhesion or heat-seal integrity.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Carrier Resin Compatibility</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">PE (LDPE, LLDPE, HDPE) and PP are the most common carriers; non-migratory silicone-based slip systems are increasingly used in multilayer and food-contact films where migration to the surface could affect sealing or printing layers.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Relevant Test Standards</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">ASTM D1894 for coefficient of friction; formulations intended for food contact should comply with FDA, EU 10/2011, or equivalent regional food-contact regulations.</p>
+                            </li>
+                        </ul>
+
+                        <h3 style="margin-top: 25px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Target Applications</h3>
+                        <p style="margin-top: 10px;">Ideal for packaging films, take-up rolls and converting operations, injection-molded parts such as medical components, high-speed automated packaging lines, and agricultural and industrial films.</p>
+                    </div>
+
+                    <!-- Tab Content: Slip + Antiblock Masterbatch -->
+                    <div id="tab-slip-antiblock" class="tab-content">
+                        <h2>Two Essential Film Performance Properties, in One Masterbatch</h2>
+                        <p>Our Slip + Antiblock Masterbatch combines slip agents and anti-blocking particles in a single, pre-dispersed concentrate, solving two of the most common film handling challenges at once. It reduces surface friction for smooth unwinding and handling, while preventing film layers from sticking together during storage and converting — all without the need to dose two separate additives.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Why Choose Our Slip + Antiblock Masterbatch?</h3>
+                        <p style="margin-top: 10px;">Our combined masterbatch addresses two related but distinct challenges in one step. The slip component migrates to the film surface to lower friction, allowing smooth movement over rollers and guides and easy unwinding from rolls. At the same time, the antiblock component creates controlled micro-roughness that keeps film layers from adhering to each other during winding, stacking, and storage.</p>
+                        <p style="margin-top: 10px;">Using a single combined masterbatch simplifies dosing and formulation, reduces the risk of inconsistent results from managing two separate additives, and often proves more cost-effective than adding them individually. It's engineered for balanced performance, delivering reliable slip and anti-block properties without sacrificing film clarity, sealability, or printability.</p>
+                        <p style="margin-top: 10px;">It disperses evenly throughout the polymer matrix at typical let-down ratios of 1–5%, and is compatible with common film resins including LDPE, LLDPE, HDPE, and BOPP. Food-contact compliant grades are available, making it suitable for demanding packaging applications where both performance and regulatory compliance are essential. The result is faster, smoother production with fewer jams, less waste, and finished films that handle beautifully from the factory to the end user.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Technical Specifications</h3>
+                        <ul style="list-style: none; padding-left: 0; margin-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Active Chemistry</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">A dual-function formulation combining fatty acid amide slip agents (erucamide or oleamide) or non-migratory silicone with inorganic anti-block particles (silica or talc). Some advanced formulations use a modified silicone polymer as the primary active for both functions simultaneously.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Mechanism of Action</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">The slip component migrates to the surface to reduce friction and improve handling, while the anti-block particles create physical micro-roughness that prevents layer-to-layer adhesion. Because both functions are pre-dispersed and balanced in a single carrier, the two mechanisms are formulated to work together without one undermining the other — for example, without the slip agent overwhelming the anti-block texture, or vice versa.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Target Performance</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Typical static coefficient of friction (COF) values of 0.4–0.6 and kinetic COF of 0.2–0.4, balancing enough slip for smooth handling with enough surface texture for stable stacking (tested per ASTM D1894).</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Dosage</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Typically used at 1% to 5% let-down ratio, with the exact level depending on base resin, film thickness, and target performance; starting at the manufacturer's recommended baseline and adjusting incrementally is standard practice.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Carrier Resin Compatibility</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">LDPE, LLDPE, HDPE, and BOPP; common combinations include oleamide + talc for high-speed packaging (e.g. bread or produce bags) and silicone + synthetic silica for premium multilayer films such as meat or cheese packaging.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Relevant Test Standards</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">ASTM D1894 (coefficient of friction) and ASTM D3354 (blocking force); food-contact compliance available per FDA or EU 10/2011 requirements.</p>
+                            </li>
+                        </ul>
+
+                        <h3 style="margin-top: 25px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Target Applications</h3>
+                        <p style="margin-top: 10px;">Ideal for food and produce packaging films, agricultural and greenhouse films, high-speed packaging and converting lines, and industrial films requiring both smooth handling and reliable separation.</p>
+                    </div>
+
+                    <!-- Tab Content: Desiccant Masterbatch -->
+                    <div id="tab-desiccant" class="tab-content">
+                        <h2>Eliminating Moisture-Related Defects in Plastic Processing</h2>
+                        <p>Our Desiccant Masterbatch is formulated to chemically bind moisture present in raw materials, recycled resins, and hygroscopic polymers, solving one of the most common causes of processing defects. Built around highly effective moisture-absorbing agents dispersed in a compatible carrier resin, it removes water from the system in real time, keeping production running smoothly without the need for costly pre-drying.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Why Choose Our Desiccant Masterbatch?</h3>
+                        <p style="margin-top: 10px;">Our desiccant masterbatch works by chemically reacting with moisture present in the polymer melt, converting it into a stable compound rather than allowing it to turn into steam. This prevents the fisheyes, bubbles, holes, streaks, and surface defects that moisture commonly causes during extrusion, injection molding, and blow molding, resulting in a cleaner, more consistent finished product.</p>
+                        <p style="margin-top: 10px;">It's especially valuable for recycled and reprocessed polymers, which often carry unpredictable moisture levels from prior use or storage, as well as for hygroscopic materials, fillers, and pigments that readily absorb humidity from the air. By binding this moisture during processing, it allows manufacturers to increase filler and recycled content levels while maintaining strength and appearance.</p>
+                        <p style="margin-top: 10px;">Using desiccant masterbatch eliminates the need for separate drying equipment and the energy, time, and floor space that process requires, letting you solve moisture problems immediately without stopping production. It also helps protect processing equipment from corrosion caused by humid materials. The result is fewer defects, lower waste, reduced energy consumption, and the ability to confidently use recycled or humidity-sensitive materials in your production.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Technical Specifications</h3>
+                        <ul style="list-style: none; padding-left: 0; margin-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Active Chemistry</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Primarily calcium oxide (CaO), a highly reactive moisture-scavenging compound; some formulations use silica gel for gentler absorption in clarity-sensitive applications, or zeolite for stability in recycled-content processing at high temperatures.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Mechanism of Action</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Calcium oxide reacts chemically and irreversibly with water molecules (CaO + H₂O → Ca(OH)₂), converting moisture into a stable solid compound rather than allowing it to vaporize into steam during melt processing. This prevents the internal steam pressure that otherwise causes voids, fisheyes, and surface defects as the material passes through the extruder or mold.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Absorption Capacity</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Concentrates can bind moisture up to a theoretical maximum of around 20% of the masterbatch's own weight, though practical binding capacity is typically lower depending on processing conditions and residence time.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Dosage Guideline</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">A common rule of thumb is approximately 1% desiccant masterbatch per 0.15% moisture content present in the polymer or compound, though this should be adjusted based on actual moisture testing of the incoming material.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Carrier Resin Compatibility</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">PE (LDPE, LLDPE, HDPE) and PP; suitable for both virgin resins with storage-related moisture pickup and recycled/post-consumer resins with variable and often higher moisture content.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Additional Benefits</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Because it removes moisture from the system, it also helps reduce corrosion of metal extruder components caused by humid processing conditions, and enables higher filler or recycled-content loading without sacrificing product strength.</p>
+                            </li>
+                        </ul>
+
+                        <h3 style="margin-top: 25px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Target Applications</h3>
+                        <p style="margin-top: 10px;">Ideal for blown film extrusion, injection molding, blow molding, recycled and post-consumer resin processing, twin-wall and corrugated sheet production, and any application using hygroscopic or humidity-exposed raw materials.</p>
+                    </div>
+
+                    <!-- Tab Content: UV Masterbatch -->
+                    <div id="tab-uv" class="tab-content">
+                        <h2>Long-Lasting Protection Against Sun and Weather Damage</h2>
+                        <p>Our UV Masterbatch is formulated with high-performance UV stabilizers to protect plastic products from the damaging effects of prolonged sunlight and outdoor exposure. Ultraviolet radiation breaks down polymer chains over time, leading to fading, cracking, chalking, and loss of strength — our masterbatch is designed to counter this degradation and extend the working life of your products, even in the harshest outdoor conditions.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Why Choose Our UV Masterbatch?</h3>
+                        <p style="margin-top: 10px;">Our UV masterbatch works by absorbing or neutralizing harmful UV radiation before it can break down the polymer structure, protecting products from discoloration, brittleness, and loss of mechanical strength. This keeps colours vibrant, surfaces intact, and materials flexible for far longer than unprotected plastics, even after years of direct sun exposure.</p>
+                        <p style="margin-top: 10px;">It integrates smoothly into standard processing without disrupting other pigments, additives, or compounds already in the formulation, and shows low volatility so protection remains effective throughout the product's service life rather than fading away early. Alongside UV protection, it also contributes to better overall thermal stability, helping products withstand heat as well as light exposure.</p>
+                        <p style="margin-top: 10px;">Formulations are available across a range of active-ingredient loadings to match different levels of exposure risk, and can be tailored to specific base resins such as PE, PP, or PET. Grades are also available for food-contact and other regulated applications, so you can add reliable, long-term UV protection without compromising compliance. The result is a more durable, resilient product that holds its appearance and performance long after it leaves the factory.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Technical Specifications</h3>
+                        <ul style="list-style: none; padding-left: 0; margin-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Active Chemistry</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Formulated with Hindered Amine Light Stabilizers (HALS) and/or UV absorbers such as benzotriazoles and benzophenones. HALS work by continuously scavenging free radicals generated during photo-oxidation, regenerating themselves in a repeating protective cycle rather than being consumed in a single reaction. UV absorbers act differently — they absorb high-energy UV photons and dissipate the energy as harmless heat before it can break polymer bonds.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Mechanism of Action</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Prevents photodegradation by interrupting the oxidation chain reaction at the molecular level, protecting against chain scission (loss of molecular weight), which is the underlying cause of embrittlement, chalking, and colour fade.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Active Ingredient Loading</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Typically available from 1% to 20% active content, depending on required exposure duration and climate severity. Higher loadings are used for long-term outdoor applications such as multi-season greenhouse films.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Carrier Resin Compatibility</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">LDPE, LLDPE, HDPE, PP, and PET carriers, selected to match the base polymer of the final product for optimal dispersion and migration behavior.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Special Grades</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Anti-sulphur UV masterbatch is available for agricultural applications where sulphur-based pesticides and fungicides are present, as sulphur compounds can otherwise interfere with UV stabilizer performance.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Relevant Test Standards</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Performance is typically evaluated using accelerated weathering methods such as ASTM G154 (QUV exposure) and ASTM D4329, alongside real-time outdoor exposure trials for long-term validation.</p>
+                            </li>
+                        </ul>
+
+                        <h3 style="margin-top: 25px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Target Applications</h3>
+                        <p style="margin-top: 10px;">Ideal for agricultural films and mulch films, greenhouse covers, packaging, automotive components, construction materials, outdoor furniture, pipes, and any plastic product exposed to prolonged sunlight or outdoor weathering.</p>
+                    </div>
+
+                    <!-- Tab Content: Antiblock Masterbatch -->
+                    <div id="tab-antiblock" class="tab-content">
+                        <h2>Preventing Film Layers from Sticking, Without Compromising Clarity</h2>
+                        <p>Our Antiblock Masterbatch is formulated to stop plastic film layers from sticking together during production, storage, and transport. Using finely dispersed mineral or synthetic particles in a compatible carrier resin, it creates controlled micro-roughness on the film surface, keeping layers separate while preserving the optical clarity and strength your products need.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Why Choose Our Antiblock Masterbatch?</h3>
+                        <p style="margin-top: 10px;">Our antiblock masterbatch works by dispersing fine particles, such as silica or talc, throughout the polymer matrix, creating tiny surface irregularities that keep film layers from adhering to one another. This prevents the natural clinging that occurs between smooth polymer surfaces, ensuring rolls unwind cleanly and sheets separate easily during handling and converting.</p>
+                        <p style="margin-top: 10px;">By reducing film tearing and jamming during high-speed unwinding, it cuts downtime and material waste while allowing production lines to run faster and more reliably. It's engineered to achieve this without significantly affecting film transparency or mechanical strength, so your products keep the clean, high-quality look customers expect.</p>
+                        <p style="margin-top: 10px;">Particle size can be tailored to your film thickness and clarity requirements, striking the right balance between effective anti-blocking and optical performance. It's compatible with common resins including LDPE, LLDPE, HDPE, and BOPP, and food-contact compliant grades are available for packaging applications. The result is smoother production, fewer defects, and finished films that perform reliably from the factory to the end user.</p>
+
+                        <h3 style="margin-top: 30px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Technical Specifications</h3>
+                        <ul style="list-style: none; padding-left: 0; margin-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Active Chemistry</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Inorganic particulates such as synthetic silica (silicon dioxide), diatomaceous earth, or talc; spherical silica is generally preferred over irregular-shaped particles like talc because it minimizes haze while still achieving anti-blocking performance.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Mechanism of Action</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Fine particles dispersed through the polymer matrix create controlled micro-roughness at the film surface, physically separating adjacent layers and disrupting the Van der Waals forces and molecular-level adhesion that cause smooth polymer surfaces to stick together (blocking).</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Particle Size</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Typically ranges from 2–10 microns (up to 25 microns for heavier films), selected based on film thickness and the balance required between anti-blocking effectiveness and optical clarity.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Target Performance</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Blocking force is measured per ASTM D3354, with well-formulated antiblock systems typically achieving values below 100 g/cm².</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Dosage</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">Commonly used at 1% to 5% by weight, with the specific loading tailored to film thickness, resin type, and required blocking-force reduction.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Carrier Resin Compatibility</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">LDPE, LLDPE, HDPE, PP, and BOPP; processing temperature compatibility typically spans 160–260°C depending on the resin system.</p>
+                            </li>
+                            <li class="ios-card" style="padding: 16px !important; gap: 8px; grid-column: span 2;">
+                                <strong style="color: var(--color-secondary); font-size: 0.95rem;">Relevant Test Standards</strong>
+                                <p style="font-size: 0.85rem; line-height: 1.5; color: var(--color-text); margin: 0;">ASTM D3354 (blocking force); food-contact grades should meet FDA, EU 10/2011, or GB 9685 compliance depending on target export markets.</p>
+                            </li>
+                        </ul>
+
+                        <h3 style="margin-top: 25px; color: var(--color-secondary); font-family: var(--font-heading); font-size: 1.4rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; display: inline-block;">Target Applications</h3>
+                        <p style="margin-top: 10px;">Ideal for food packaging films, produce bags, shrink wraps, agricultural and greenhouse films, industrial liners and protective wraps, and any film application prone to blocking during storage or handling.</p>
+                    </div>
+
+                </div>
+
+                <div class="ios-card" style="margin-top: 40px; background-color: rgba(242, 130, 18, 0.02); border: 1px dashed var(--color-primary); padding: 24px; border-radius: var(--radius-md);">
+                    <h4 style="color: var(--color-primary); font-family: var(--font-heading); margin-bottom: 8px; font-weight: 700;">Bhimrajka Commitment</h4>
+                    <p style="font-size: 0.92rem; line-height: 1.6; margin: 0;">
+                        We support converters and brand owners through our core pillars:
+                        <strong>Consistency</strong> (precise compounding replication),
+                        <strong>Quality</strong> (certified base polymers and chemical additives),
+                        <strong>High Performance</strong> (strict compliance with safety standards), and
+                        <strong>Service</strong> (on-demand technical customization and custom pilots).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid-layout">
+            <div class="footer-brand-pane">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="Bhimrajka Logo" class="footer-logo-img">
+                </div>
+                <p>Advanced masterbatches, custom functional compounding, and premium specialty solutions driving progress across global markets.</p>
+                <p class="footer-copyright">&copy; 2026 Bhimrajka Ltd. All rights reserved.<br>CIN: U25111MH1993PLC072458</p>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Solutions</h4>
+                <ul>
+                    <li><a href="additive-masterbatch.html" class="active-nav">Additive Masterbatches</a></li>
+                    <li><a href="black-masterbatch.html">Black Masterbatch</a></li>
+                    <li><a href="color-masterbatch.html">Color Masterbatch</a></li>
+                    <li><a href="filler-masterbatch.html">Filler Masterbatches</a></li>
+                    <li><a href="specialty-compounds.html">Specialty Compounds</a></li>
+                    <li><a href="white-masterbatch.html">White Masterbatch</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="applications.html">Applications</a></li>
+                    <li><a href="index.html">Technical Center</a></li>
+                    <li><a href="index.html">Sustainability</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Headquarters</h4>
+                <p>184-B, Maker Tower 'E', 18th Floor, Cuffe Parade, Mumbai - 400005, India</p>
+                <p style="margin-top: 10px;"><strong>Email:</strong> info@polmannindia.com</p>
+                <p><strong>Tel:</strong> +91-22-4050 4050</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const triggers = document.querySelectorAll('.tab-trigger');
+            const contents = document.querySelectorAll('.tab-content');
+            
+            triggers.forEach(trigger => {
+                trigger.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Remove active class from all triggers
+                    triggers.forEach(t => t.classList.remove('active'));
+                    // Hide all tab contents
+                    contents.forEach(c => c.classList.remove('active'));
+                    
+                    // Add active class to clicked trigger
+                    this.classList.add('active');
+                    
+                    // Show corresponding content
+                    const tabId = this.getAttribute('data-tab');
+                    const targetContent = document.getElementById(tabId);
+                    if (targetContent) {
+                        targetContent.classList.add('active');
+                    }
+                    
+                    // Smooth scroll to top of main content pane if on mobile
+                    if (window.innerWidth <= 768) {
+                        const contentPane = document.querySelector('.main-content-pane');
+                        if (contentPane) {
+                            contentPane.scrollIntoView({ behavior: 'smooth' });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

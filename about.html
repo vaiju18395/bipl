@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Bhimrajka Industries Pvt. Ltd.</title>
+    <meta name="description" content="Discover Bhimrajka Industries Pvt. Ltd. - leading manufacturers of high-performance masterbatches under flagship brand OptiBatch™. Learn about our legacy, certifications, R&D, and certified workplace culture.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Page Specific Premium Styles to bypass browser cache -->
+    <style>
+        /* ══════════════════════════════════════════
+           ABOUT US PAGE PREMIUM STYLES
+           ══════════════════════════════════════════ */
+
+
+        .profile-intro-grid {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-intro-block {
+            margin-bottom: 0;
+        }
+
+        .profile-intro-text {
+            font-size: 1.15rem;
+            line-height: 1.75;
+            font-weight: 400;
+            color: var(--color-secondary);
+            font-family: var(--font-body);
+            border-left: 4px solid var(--color-primary);
+            padding-left: 20px;
+        }
+
+        .profile-intro-gptw {
+            flex-shrink: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-intro-gptw-card {
+            background-color: var(--color-white);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            border-radius: 20px;
+            padding: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 180px;
+            transition: all 0.3s ease;
+        }
+
+        .profile-intro-gptw-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+        }
+
+        .profile-intro-gptw-img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .slanted-tab-header {
+            background-color: rgba(242, 130, 18, 0.08);
+            color: var(--color-secondary);
+            font-weight: 700;
+            font-size: 1.05rem;
+            padding: 8px 24px 8px 16px;
+            display: inline-block;
+            clip-path: polygon(0 0, 92% 0, 100% 100%, 0 100%);
+            margin-bottom: 16px;
+            border-left: 4px solid var(--color-primary);
+            font-family: var(--font-heading);
+        }
+
+        /* Unified iOS Card Framework */
+        .ios-card {
+            background-color: var(--color-white) !important;
+            border: 1px solid rgba(0, 0, 0, 0.05) !important;
+            border-radius: 20px !important;
+            padding: 24px !important;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03), 0 1px 8px rgba(0, 0, 0, 0.015) !important;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            font-family: var(--font-body);
+        }
+
+        .ios-card:hover {
+            transform: translateY(-4px) !important;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06) !important;
+            border-color: rgba(0, 0, 0, 0.08) !important;
+        }
+
+        .ios-card-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            width: 100%;
+        }
+
+        .ios-squircle {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: inset 0 -1.5px 3px rgba(0,0,0,0.04);
+        }
+
+        .ios-badge {
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-family: var(--font-heading);
+        }
+
+        .vector-icon {
+            width: 22px;
+            height: 22px;
+            display: block;
+        }
+
+        /* iOS Squircle & Badge Color Modifiers */
+        .pin-squircle { background-color: rgba(242, 130, 18, 0.08); color: var(--color-primary); }
+        .pin-badge { background-color: rgba(242, 130, 18, 0.08); color: var(--color-primary); }
+
+        .factory-squircle { background-color: rgba(59, 130, 246, 0.08); color: #3b82f6; }
+        .factory-badge { background-color: rgba(59, 130, 246, 0.08); color: #3b82f6; }
+
+        .buildings-squircle { background-color: rgba(139, 92, 246, 0.08); color: #8b5cf6; }
+        .buildings-badge { background-color: rgba(139, 92, 246, 0.08); color: #8b5cf6; }
+
+        .chart-squircle { background-color: rgba(16, 185, 129, 0.08); color: #10b981; }
+        .chart-badge { background-color: rgba(16, 185, 129, 0.08); color: #10b981; }
+
+        .mission-squircle { background-color: rgba(242, 130, 18, 0.08); color: var(--color-primary); }
+        .mission-badge { background-color: rgba(242, 130, 18, 0.08); color: var(--color-primary); }
+
+        .vision-squircle { background-color: rgba(59, 130, 246, 0.08); color: #3b82f6; }
+        .vision-badge { background-color: rgba(59, 130, 246, 0.08); color: #3b82f6; }
+
+        .cert-squircle { background-color: rgba(234, 179, 8, 0.08); color: #eab308; }
+        .cert-badge { background-color: rgba(234, 179, 8, 0.08); color: #eab308; }
+
+        .micro-squircle { background-color: rgba(6, 182, 212, 0.08); color: #06b6d4; }
+        .micro-badge { background-color: rgba(6, 182, 212, 0.08); color: #06b6d4; }
+
+        /* Grids & Spacing */
+        .premium-facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 35px;
+        }
+
+        .facility-val {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--color-secondary);
+            margin: 0;
+        }
+
+        .sales-offices-flex {
+            display: flex;
+            gap: 10px;
+            margin-top: 8px;
+            flex-wrap: wrap;
+        }
+
+        .sales-offices-flex span {
+            background-color: rgba(7, 28, 94, 0.04);
+            color: var(--color-secondary);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            border: 1px solid rgba(7, 28, 94, 0.02);
+        }
+
+        .premium-dashboard-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 35px;
+        }
+
+        .dash-desc {
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: var(--color-text);
+            margin-bottom: 16px;
+        }
+
+        .badge-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .badge-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background-color: rgba(0, 0, 0, 0.015);
+            padding: 10px 16px;
+            border-radius: 8px;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .badge-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .badge-info strong {
+            color: var(--color-secondary);
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .badge-info span {
+            font-size: 0.82rem;
+            color: var(--color-muted);
+        }
+
+        .rd-feature-box {
+            background-color: rgba(0, 0, 0, 0.015);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            padding: 14px 18px;
+            border-radius: 8px;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .rd-feature-box p {
+            font-size: 0.88rem;
+            line-height: 1.55;
+            color: var(--color-text);
+            margin: 0;
+        }
+
+        /* Mission & Vision Section */
+        .mission-vision-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .ios-card-body {
+            font-size: 0.92rem;
+            line-height: 1.6;
+            color: var(--color-text);
+            margin: 0;
+            font-family: var(--font-body);
+        }
+
+        /* Great Place To Work Section */
+        .gptw-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .gptw-text {
+            font-size: 0.92rem;
+            line-height: 1.7;
+            color: var(--color-text);
+            font-family: var(--font-body);
+        }
+
+        .gptw-badge-card {
+            background-color: var(--color-white);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            border-radius: 20px;
+            padding: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 240px;
+            margin: 0 auto;
+            transition: var(--transition-normal);
+        }
+
+        .gptw-badge-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+        }
+
+        .gptw-img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        @media (max-width: 1200px) {
+            .premium-products-portfolio {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .mission-vision-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .mv-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            
+            .mv-icon-wrapper {
+                min-width: 160px;
+            }
+
+            .global-reach-card {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .premium-dashboard-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .profile-intro-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+                text-align: left;
+            }
+            .profile-intro-gptw {
+                justify-content: flex-start;
+            }
+
+
+            .premium-facilities-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .premium-products-portfolio {
+                grid-template-columns: 1fr;
+            }
+
+            .gptw-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+            
+            .gptw-badge-card {
+                max-width: 220px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="assets/images/logo.png" alt="Bhimrajka Logo" class="logo-img">
+                </a>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-item">Home</a></li>
+                    
+                    <li><a href="about.html" class="nav-item active-nav">About Us</a></li>
+
+                    <li class="nav-dropdown-wrapper">
+                        <a href="solutions.html" class="nav-item dropdown-trigger">Solutions <span class="chevron"></span></a>
+                        <ul class="dropdown-menu">
+                            <li class="nav-subdropdown-wrapper">
+                                <a href="additive-masterbatch.html" class="subdropdown-trigger">Additive Masterbatches <span class="chevron-right"></span></a>
+                                <ul class="subdropdown-menu">
+                                    <li><a href="additive-masterbatch.html#absorb">OptiBatch® Absorb</a></li>
+                                    <li><a href="additive-masterbatch.html#anox">OptiBatch® Anox</a></li>
+                                    <li><a href="additive-masterbatch.html#antiblock">OptiBatch® Antiblock</a></li>
+                                    <li><a href="additive-masterbatch.html#antistat">OptiBatch® Antistat</a></li>
+                                    <li><a href="additive-masterbatch.html#flow">OptiBatch® Flow</a></li>
+                                    <li><a href="additive-masterbatch.html#glide">OptiBatch® Glide</a></li>
+                                    <li><a href="additive-masterbatch.html#gloss">OptiBatch® Gloss</a></li>
+                                    <li><a href="additive-masterbatch.html#halo">OptiBatch® Halo</a></li>
+                                    <li><a href="additive-masterbatch.html#protect">OptiBatch® Protect</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="black-masterbatch.html">Black Masterbatch</a></li>
+                            <li><a href="color-masterbatch.html">Color Masterbatch</a></li>
+                            <li><a href="filler-masterbatch.html">Filler Masterbatches</a></li>
+                            <li><a href="specialty-compounds.html">Specialty Compounds</a></li>
+                            <li><a href="white-masterbatch.html">White Masterbatch</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-dropdown-wrapper">
+                        <a href="applications.html" class="nav-item dropdown-trigger">Industries <span class="chevron"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="agricultural.html">Agricultural</a></li>
+                            <li><a href="appliances.html">Appliances</a></li>
+                            <li><a href="automotive.html">Automotive</a></li>
+                            <li><a href="household.html">Household</a></li>
+                            <li><a href="hygiene.html">Hygiene</a></li>
+                            <li><a href="material-handling.html">Material Handling</a></li>
+                            <li><a href="packaging.html">Packaging</a></li>
+                            <li><a href="petrochemicals.html">Petrochemicals</a></li>
+                        </ul>
+                    </li>
+
+                    
+                    <li><a href="contact.html" class="nav-item btn-contact-nav">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Corporate Profile Section -->
+    <section class="section-padding about-content-section" id="profile" style="background-color: var(--color-white); padding-top: 120px;">
+        <div class="container">
+            <h1 class="section-title" style="margin-bottom: 24px; font-weight: 200;"></h1>
+            <div class="profile-intro-grid">
+                <div class="profile-intro-block">
+                    <p class="profile-intro-text">
+                        Since 2010, Bhimrajka Industries Pvt. Ltd. has been at the forefront of the plastics compounding and masterbatch industry in India, proudly producing and exporting high-quality colour, white, black, additive, and filler masterbatches. Our innovative products help to shape advancements in the plastics, packaging, automotive, and textile industries. We are proud to be officially certified as a Great Place to Work®, reflecting our commitment to fostering a high-trust, inclusive, and collaborative environment.
+                    </p>
+                </div>
+                <div class="profile-intro-gptw">
+                    <div class="profile-intro-gptw-card">
+                        <img src="assets/images/great_place_to_work.png" alt="Great Place to Work Certified Badge" class="profile-intro-gptw-img">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Headquarter & Facilities Premium iOS-style Cards -->
+            <div class="slanted-tab-header">Headquarter and Production Facilities:</div>
+            <div class="premium-facilities-grid">
+                <!-- Corporate Headquarter -->
+                <div class="ios-card">
+                    <div class="ios-card-header">
+                        <div class="ios-squircle pin-squircle">
+                            <svg class="vector-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ios-badge pin-badge">Corporate Headquarter</span>
+                        </div>
+                    </div>
+                    <p class="facility-val">Mumbai, India</p>
+                </div>
+                <!-- Manufacturing Plant -->
+                <div class="ios-card">
+                    <div class="ios-card-header">
+                        <div class="ios-squircle factory-squircle">
+                            <svg class="vector-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M2 22h20M17 22V10l-5 4V10L7 14V4l-5 4v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ios-badge factory-badge">Manufacturing Plant</span>
+                        </div>
+                    </div>
+                    <p class="facility-val">Shrirampur, Maharashtra</p>
+                </div>
+                <!-- Regional Offices -->
+                <div class="ios-card">
+                    <div class="ios-card-header">
+                        <div class="ios-squircle buildings-squircle">
+                            <svg class="vector-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 21h18M5 21V7l8-4v18M13 21V11l6-3v13M9 9h0M9 13h0M9 17h0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ios-badge buildings-badge">Offices &amp; Network</span>
+                        </div>
+                    </div>
+                    <div class="sales-offices-flex">
+                        <span>Mumbai</span>
+                        <span>Kolkata</span>
+                        <span>Chennai</span>
+                        <span>New Delhi</span>
+                    </div>
+                </div>
+                <!-- Capacity -->
+                <div class="ios-card">
+                    <div class="ios-card-header">
+                        <div class="ios-squircle chart-squircle">
+                            <svg class="vector-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 3v18h18M18.7 8l-5.1 5.2-2.8-2.7L7 14.3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ios-badge chart-badge">Production Capacity</span>
+                        </div>
+                    </div>
+                    <p class="facility-val">Over 1,30,000 MT</p>
+                </div>
+            </div>
+
+            <!-- Premium Dashboard Grid for Certifications & R&D -->
+            <div class="premium-dashboard-grid">
+                <!-- Certifications (iOS Card Style) -->
+                <div class="ios-card">
+                    <div class="ios-card-header">
+                        <div class="ios-squircle cert-squircle">
+                            <svg class="vector-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 15a3 3 0 100-6 3 3 0 000 6z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M13 2.05v3M13 18.95v3M3.05 11h3M18.95 11h3M6.03 4.03l2.12 2.12M14.85 12.85l2.12 2.12M4.03 14.85l2.12-2.12M12.85 6.03l2.12-2.12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M12 2a10 10 0 100 20 10 10 0 000-20z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ios-badge cert-badge">Certifications</span>
+                        </div>
+                    </div>
+                    <p class="dash-desc">Our commitment to quality and environmental safety is endorsed by leading international accreditations:</p>
+                    <div class="badge-list">
+                        <div class="badge-item">
+                            <span class="badge-icon">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-primary); display: block;">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </span>
+                            <div class="badge-info">
+                                <strong>ISO 9001:2015</strong>
+                                <span>Quality Management System</span>
+                            </div>
+                        </div>
+                        <div class="badge-item">
+                            <span class="badge-icon">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-primary); display: block;">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </span>
+                            <div class="badge-info">
+                                <strong>ISO 14001:2015</strong>
+                                <span>Environmental Management System</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Research & Development (iOS Card Style) -->
+                <div class="ios-card">
+                    <div class="ios-card-header">
+                        <div class="ios-squircle micro-squircle">
+                            <svg class="vector-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 18h12M12 18V6a3 3 0 10-6 0v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M10 14h6m-3-4V4a2 2 0 10-4 0v6M18 14h2M18 18h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ios-badge micro-badge">Research &amp; Development</span>
+                        </div>
+                    </div>
+                    <p class="dash-desc">Driving the future of plastic engineering through state-of-the-art compounding and material testing validation:</p>
+                    <div class="rd-feature-box">
+                        <p>Our compounding laboratories are equipped with twin-screw compounding extruders and testing equipment to ensure strict quality control (QA) and consistent masterbatch properties.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="section-padding mission-vision-section" id="mission-vision" style="background-color: #f8fafc; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+        <div class="container">
+            <div class="mission-vision-grid">
+                <!-- Mission Card (iOS Style) -->
+                <div class="ios-card">
+                    <div class="ios-card-header">
+                        <div class="ios-squircle mission-squircle">
+                            <svg class="vector-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                                <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2" />
+                                <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+                                <path d="M19.5 4.5L13.5 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                <path d="M19.5 4.5H16.5M19.5 4.5V7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ios-badge mission-badge">MISSION</span>
+                        </div>
+                    </div>
+                    <p class="ios-card-body">Our Mission is a statement of what we stand for. It touches our interactions, activities and relationships with all our stakeholders. The way we do our business, our work culture, our quality perspectives, our obsession with innovative technologies and our commitment to our human resources are all singularly focused on enhancing and adding value.</p>
+                </div>
+                
+                <!-- Vision Card (iOS Style) -->
+                <div class="ios-card">
+                    <div class="ios-card-header">
+                        <div class="ios-squircle vision-squircle">
+                            <svg class="vector-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18h6m-6 3h6m-3-18C8.14 3 6 5.14 6 9c0 2.5 1.5 4.5 2.5 5.5l1 1.5h5l1-1.5c1-1 2.5-3 2.5-5.5 0-3.86-2.14-6-6-6z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ios-badge vision-badge">VISION</span>
+                        </div>
+                    </div>
+                    <p class="ios-card-body">To attain and maintain leadership status in our chosen field of business. Focusing all out actions towards total customer satisfaction. Continuously striving to innovate our processes, products and services to generate value for money in all our efforts - both internal and external. Making total employee involvement, sincerity of purpose and commitment to objectives as the foundations of this vision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid-layout">
+            <div class="footer-brand-pane">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="Bhimrajka Logo" class="footer-logo-img">
+                </div>
+                <p>Advanced masterbatches, custom functional compounding, and premium specialty solutions driving progress across global markets.</p>
+                <p class="footer-copyright">&copy; 2026 Bhimrajka Industries Pvt. Ltd. All rights reserved.</p>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Solutions</h4>
+                <ul>
+                    <li><a href="additive-masterbatch.html">Additive Masterbatches</a></li>
+                    <li><a href="black-masterbatch.html">Black Masterbatch</a></li>
+                    <li><a href="color-masterbatch.html">Color Masterbatch</a></li>
+                    <li><a href="filler-masterbatch.html">Filler Masterbatches</a></li>
+                    <li><a href="specialty-compounds.html">Specialty Compounds</a></li>
+                    <li><a href="white-masterbatch.html">White Masterbatch</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="applications.html">Applications</a></li>
+                    <li><a href="index.html">Technical Center</a></li>
+                    <li><a href="index.html">Sustainability</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Headquarters</h4>
+                <p>184-B, Maker Tower 'E', 18th Floor, Cuffe Parade, Mumbai - 400005, India</p>
+                <p style="margin-top: 10px;"><strong>Email:</strong> info@polmannindia.com</p>
+                <p><strong>Tel:</strong> +91-22-4050 4050</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
